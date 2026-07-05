@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0042_000.yaml, hash: 'sha256:f209fc9bb4da939c122be8bc64ca658b2f464e10ad8b7388152b5bd1990fd441'}
-  - {seq: 1, filename: KR6k0042_001.yaml, hash: 'sha256:a12aaa4d01a157e84f53b3e072db662150b473ba45eac5d05c40f7b7fce2e439'}
+  - {seq: 1, filename: KR6k0042_001.yaml, hash: 'sha256:5c09d22773458feab97968190bb4ced8dc7cd7039888e5777c2d4b0d757ae41b'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0042_001.markers.yaml, hash: 'sha256:b33501af7ac6591d4c088361f403db09dacdc041305b6c0f3a3e011970d6439b'}
+  - {seq: 0, role: markers, filename: assets/KR6k0042_000.markers.yaml, hash: 'sha256:99f92ba72bbdd84154e782b531a16f9dba514e9885511615abf1c25470db5c3c'}
+  - {seq: 1, role: markers, filename: assets/KR6k0042_001.markers.yaml, hash: 'sha256:917d80de8ca43de74ea02724fad8c6890e17cd5e1d720902f33f251e257783a0'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 律二十二明了論一卷
   type: juan
   level: 1
-hash: sha256:ddca33f6096519cea381985bc41f79b11d0fa6c733656a35e7aad7dbb208a062
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:0adc7d42fa394163c88bef01b29e25b93e327ad374736c726e135977396de773
